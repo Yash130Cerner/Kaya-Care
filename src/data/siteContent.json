@@ -19,8 +19,15 @@
   },
 
   "booking": {
-    "mode": "modal",
+    "mode": "phone",
     "externalUrl": "",
+    "phonePrompt": {
+      "heading": "Book by phone",
+      "intro": "Kaya Care is taking bookings by phone for now. Give Nishit a call and he'll find a time that works for you.",
+      "callLabel": "Call now",
+      "copyLabel": "Copy number",
+      "copiedLabel": "Copied!"
+    },
     "heading": "Request a session",
     "intro": "Share a few details and Nishit will follow up to confirm a time that suits you.",
     "directBillingNote": "Direct billing available with major insurers.",

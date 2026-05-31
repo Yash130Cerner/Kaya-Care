@@ -20,19 +20,19 @@ export function BookingProvider({ children }: { children: ReactNode }) {
   const requestBooking = useCallback(() => {
     const { mode, externalUrl } = content.booking;
 
-    // OPTION B — external provider (Jane App / ClinicSense / Noterro).
-    // >>> FLIP HERE TO GO LIVE: in siteContent.json set booking.mode = "external"
-    //     and booking.externalUrl = "<Nishit's public booking URL>".
-    //     [GET FROM NISHIT — booking URL]. Until then mode stays "modal" and the
-    //     in-site request form remains the fallback (do not delete the modal).
-    // A dedicated platform is the production standard (calendars, reminders,
-    // direct billing).
+    // booking.mode (siteContent.json) controls what a "Book a Session" click does:
+    //   "phone"    → opens the call-to-book modal (BookingPhoneModal) — ACTIVE NOW,
+    //                temporary until an online booking platform is set up.
+    //   "modal"    → opens the in-site appointment-request form (BookingModal).
+    //   "external" → opens an external platform (Jane App / ClinicSense / Noterro)
+    //                at booking.externalUrl in a new tab. [GET FROM NISHIT — URL]
     if (mode === 'external' && externalUrl) {
       window.open(externalUrl, '_blank', 'noopener,noreferrer');
       return;
     }
 
-    // OPTION A — in-site appointment-request modal (default).
+    // "phone" and "modal" both open an in-site modal; the rendered modal is
+    // chosen by booking.mode in App.tsx.
     setIsOpen(true);
   }, []);
 

@@ -12,7 +12,9 @@ import { Method } from '@/components/Method';
 import { Testimonials } from '@/components/Testimonials';
 import { BookingCTA } from '@/components/BookingCTA';
 import { Footer } from '@/components/Footer';
+import { content } from '@/data/content';
 import { BookingModal } from '@/components/BookingModal';
+import { BookingPhoneModal } from '@/components/BookingPhoneModal';
 
 export default function App() {
   return (
@@ -40,8 +42,11 @@ export default function App() {
         <Footer />
       </div>
 
-      {/* Booking modal (Option A). Lives at the root so it overlays everything. */}
-      <BookingModal />
+      {/* Booking action — lives at the root so it overlays everything.
+          Phone-booking is active now (booking.mode: "phone"). Set booking.mode
+          back to "modal" in siteContent.json to restore the appointment-request
+          form once an online booking platform is in place. */}
+      {content.booking.mode === 'phone' ? <BookingPhoneModal /> : <BookingModal />}
     </BookingProvider>
   );
 }

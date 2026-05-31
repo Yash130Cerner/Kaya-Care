@@ -37,11 +37,22 @@ export interface BookingForm {
   closeLabel: string;
 }
 
+/** Copy for the call-to-book modal (booking.mode === "phone"). */
+export interface BookingPhonePrompt {
+  heading: string;
+  intro: string;
+  callLabel: string;
+  copyLabel: string;
+  copiedLabel: string;
+}
+
 export interface BookingContent {
-  /** "modal" → opens the in-site appointment-request form.
+  /** "phone"    → opens the call-to-book modal (BookingPhoneModal).
+   *  "modal"    → opens the in-site appointment-request form (BookingModal).
    *  "external" → sends every Book button to `externalUrl` (e.g. Jane App). */
-  mode: 'modal' | 'external';
+  mode: 'modal' | 'external' | 'phone';
   externalUrl: string;
+  phonePrompt: BookingPhonePrompt;
   heading: string;
   intro: string;
   directBillingNote: string;
