@@ -93,7 +93,7 @@
 }
 
 /* =============================================================
-   REDUCED MOTION — disable all non-essential movement
+   REDUCED MOTION - disable all non-essential movement
    ============================================================= */
 @media (prefers-reduced-motion: reduce) {
   html {

@@ -1,4 +1,4 @@
-# Nishit Shah, RMT — Website
+# Nishit Shah, RMT - Website
 
 A premium one-page website for **Nishit Shah, Registered Massage Therapist**.
 Built with React + TypeScript + Vite + Tailwind CSS. Calm, editorial, accessible,
@@ -18,7 +18,7 @@ npm install      # install dependencies
 npm run dev      # start the dev server
 ```
 
-Then open the URL Vite prints — by default **http://localhost:5173**.
+Then open the URL Vite prints - by default **http://localhost:5173**.
 
 ## Build & preview production
 
@@ -34,7 +34,7 @@ npm run preview  # serves the built site locally to verify it
 ## Editing content (the important part)
 
 **Almost all text lives in one file:** [`src/data/siteContent.json`](src/data/siteContent.json).
-Edit it and the site updates — you should rarely need to touch the components.
+Edit it and the site updates - you should rarely need to touch the components.
 
 It is organized by section: `brand`, `nav`, `booking`, `hero`, `positioning`,
 `credibility`, `approach`, `treatments`, `about`, `experience`, `method`,
@@ -54,16 +54,16 @@ If you add a **new field**, also add it to the matching interface in
 
 Drop real photos into `public/images/` using the exact filenames listed in
 [`public/images/README.md`](public/images/README.md). They appear automatically.
-Until then, the site shows tasteful warm placeholders — nothing looks broken.
+Until then, the site shows tasteful warm placeholders - nothing looks broken.
 
 ## Changing the booking method later
 
 Open `siteContent.json` → the `booking` object.
 
-**Option A — in-site request form (default).** `booking.mode` is `"modal"`.
+**Option A - in-site request form (default).** `booking.mode` is `"modal"`.
 Clicking any "Book" button opens an accessible appointment-request modal.
 
-**Option B — external booking platform (Jane App, Noterro, ClinicSense, Calendly).**
+**Option B - external booking platform (Jane App, Noterro, ClinicSense, Calendly).**
 This is the production standard for most RMTs because the platform handles
 calendars, reminders, intake, and direct billing. To switch:
 
@@ -125,7 +125,7 @@ nishit-shah-rmt/
 ## Notes on the regulatory framing
 
 Copy intentionally frames physiotherapy as Nishit's **background and education**
-(in India) that *informs* his work as an RMT in Canada — never as a physiotherapy
+(in India) that *informs* his work as an RMT in Canada - never as a physiotherapy
 service offered in Canada, since "Physiotherapist" is a protected title here.
 Please keep that distinction when editing copy, and confirm final wording against
 current CMTO advertising standards before launch.

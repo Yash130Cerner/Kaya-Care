@@ -1,3 +1,4 @@
+import { Fragment } from 'react';
 import { content } from '@/data/content';
 import { Section, Container } from '@/components/ui/Section';
 import { Eyebrow, Reveal } from '@/components/ui/Reveal';
@@ -38,8 +39,15 @@ export function About() {
           <ol className="space-y-12">
             {about.acts.map((act, i) => (
               <Reveal as="li" key={act.heading} delay={i * 90}>
-                <p className="text-xs font-medium uppercase tracking-eyebrow text-clay">
-                  {act.caption}
+                <p className="flex flex-wrap items-center gap-x-2.5 text-xs font-medium uppercase tracking-eyebrow text-clay">
+                  {act.caption.map((part, ci) => (
+                    <Fragment key={part}>
+                      {ci > 0 && (
+                        <span aria-hidden="true" className="h-2.5 w-px bg-clay/40" />
+                      )}
+                      <span>{part}</span>
+                    </Fragment>
+                  ))}
                 </p>
                 <h3 className="mt-3 font-display text-2xl text-forest">{act.heading}</h3>
                 <p className="mt-4 max-w-prose text-[1.05rem] leading-relaxed text-muted">

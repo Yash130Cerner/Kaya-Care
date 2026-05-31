@@ -1,3 +1,4 @@
+import { Fragment } from 'react';
 import { content } from '@/data/content';
 import { useBooking } from '@/context/BookingContext';
 import { Container } from '@/components/ui/Section';
@@ -36,12 +37,12 @@ export function Footer() {
                 </a>
               </li>
               <li>
-                {/* Canadian number — prepend the +1 country code for the tel: link */}
+                {/* Canadian number - prepend the +1 country code for the tel: link */}
                 <a href={`tel:+1${footer.phone.replace(/\D/g, '')}`} className="transition-colors hover:text-ivory-mist">
                   {footer.phone}
                 </a>
               </li>
-              {/* Public-facing home studio — full street address confirmed OK to show. */}
+              {/* Public-facing home studio - full street address confirmed OK to show. */}
               <li className="text-ivory-mist/60">{footer.location}</li>
             </ul>
           </div>
@@ -78,7 +79,7 @@ export function Footer() {
             </h2>
             <ul className="mt-5 space-y-3 text-sm text-ivory-mist/75">
               {/* GET FROM NISHIT: real Instagram / LinkedIn URLs. These hrefs are
-                  placeholders ("#") — replace them, or remove this whole "Follow"
+                  placeholders ("#") - replace them, or remove this whole "Follow"
                   block if he has no public social profiles. */}
               {footer.social.map((s) => (
                 <li key={s.label}>
@@ -98,8 +99,15 @@ export function Footer() {
 
         {/* Registration + disclaimer */}
         <div className="mt-14 border-t border-ivory-mist/15 pt-8">
-          <p className="text-xs uppercase tracking-eyebrow text-ivory-mist/60">
-            {footer.registration}
+          <p className="flex flex-wrap items-center gap-x-3 text-xs uppercase tracking-eyebrow text-ivory-mist/60">
+            {footer.registration.map((part, i) => (
+              <Fragment key={part}>
+                {i > 0 && (
+                  <span aria-hidden="true" className="h-3 w-px bg-ivory-mist/25" />
+                )}
+                <span>{part}</span>
+              </Fragment>
+            ))}
           </p>
           <p className="mt-4 max-w-3xl text-xs leading-relaxed text-ivory-mist/45">
             {footer.disclaimer}

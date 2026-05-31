@@ -21,11 +21,11 @@ export function BookingProvider({ children }: { children: ReactNode }) {
     const { mode, externalUrl } = content.booking;
 
     // booking.mode (siteContent.json) controls what a "Book a Session" click does:
-    //   "phone"    → opens the call-to-book modal (BookingPhoneModal) — ACTIVE NOW,
+    //   "phone"    → opens the call-to-book modal (BookingPhoneModal) - ACTIVE NOW,
     //                temporary until an online booking platform is set up.
     //   "modal"    → opens the in-site appointment-request form (BookingModal).
     //   "external" → opens an external platform (Jane App / ClinicSense / Noterro)
-    //                at booking.externalUrl in a new tab. [GET FROM NISHIT — URL]
+    //                at booking.externalUrl in a new tab. [GET FROM NISHIT - URL]
     if (mode === 'external' && externalUrl) {
       window.open(externalUrl, '_blank', 'noopener,noreferrer');
       return;

@@ -76,7 +76,8 @@ export interface TreatmentItem {
 export interface StoryAct {
   heading: string;
   body: string;
-  caption: string;
+  /** Rendered as hairline-divider-separated parts, e.g. ["India", "Physiotherapy"]. */
+  caption: string[];
 }
 
 export interface EnvironmentItem {
@@ -195,7 +196,8 @@ export interface SiteContent {
     socialTitle: string;
     social: FooterLink[];
     exploreTitle: string;
-    registration: string;
+    /** Rendered as hairline-divider-separated parts. */
+    registration: string[];
     disclaimer: string;
     policies: FooterLink[];
     copyright: string;

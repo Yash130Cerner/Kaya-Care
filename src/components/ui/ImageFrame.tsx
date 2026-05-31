@@ -4,7 +4,7 @@ import type { ImageRef } from '@/types/content';
 /**
  * Displays a real photo from /public/images when present.
  * Until then, it renders an elegant warm placeholder labelled with the
- * intended subject — so the layout always looks intentional, never broken.
+ * intended subject - so the layout always looks intentional, never broken.
  *
  * To use a real image: drop a file at the path in siteContent.json
  * (e.g. /public/images/hero-treatment-room.jpg). It appears automatically.
@@ -25,7 +25,7 @@ export function ImageFrame({
 
   return (
     <div className={`relative overflow-hidden bg-stone ${rounded} ${className}`}>
-      {/* Warm placeholder — gradient mesh + subtle ring */}
+      {/* Warm placeholder - gradient mesh + subtle ring */}
       <div
         aria-hidden={loaded ? 'true' : undefined}
         className="absolute inset-0"

@@ -41,7 +41,7 @@ export function Header() {
 
       <div className="mx-auto flex max-w-content items-center justify-between px-6 py-4 sm:px-8 lg:px-12">
         {/* Wordmark + monogram */}
-        <a href="#top" className="group flex items-center gap-3" aria-label={`${brand.name} — home`}>
+        <a href="#top" className="group flex items-center gap-3" aria-label={`${brand.name} - home`}>
           <span className="flex h-9 w-9 items-center justify-center rounded-[8px] bg-forest font-display text-sm italic text-ivory-mist">
             {brand.monogram}
           </span>

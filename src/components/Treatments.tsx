@@ -42,7 +42,7 @@ export function Treatments() {
                 <span className="block h-px w-full bg-hairline transition-colors duration-500 group-hover:bg-clay/40" />
                 <p className="mt-4 text-[0.8rem] leading-relaxed text-ink/70">
                   <span className="font-medium uppercase tracking-[0.1em] text-forest">
-                    Best for —{' '}
+                    Best for -{' '}
                   </span>
                   {item.bestFor}
                 </p>

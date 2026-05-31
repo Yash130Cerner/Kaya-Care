@@ -99,13 +99,13 @@ export function BookingModal() {
     //       body: JSON.stringify(values),
     //     });
     //
-    //  2) An email service (e.g. Formspree, Resend, EmailJS) — send `values`
+    //  2) An email service (e.g. Formspree, Resend, EmailJS) - send `values`
     //     to the practitioner's inbox.
     //
     //  3) A booking platform: in most cases an RMT will use Jane App, Noterro,
     //     ClinicSense, or Calendly instead of this form. To switch entirely to
     //     that flow, set booking.mode = "external" and booking.externalUrl in
-    //     siteContent.json — every "Book" button will then open that provider
+    //     siteContent.json - every "Book" button will then open that provider
     //     and this modal won't be shown.
     // ───────────────────────────────────────────────────────────────
     setTimeout(() => {

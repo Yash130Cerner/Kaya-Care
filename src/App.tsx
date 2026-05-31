@@ -42,7 +42,7 @@ export default function App() {
         <Footer />
       </div>
 
-      {/* Booking action — lives at the root so it overlays everything.
+      {/* Booking action - lives at the root so it overlays everything.
           Phone-booking is active now (booking.mode: "phone"). Set booking.mode
           back to "modal" in siteContent.json to restore the appointment-request
           form once an online booking platform is in place. */}

@@ -36,7 +36,7 @@
       "Mobility & Recovery Support",
       "Deep Tissue & Muscle Release",
       "Relaxation & Nervous-System Reset",
-      "Personalized RMT Session — not sure yet"
+      "Personalized RMT Session - not sure yet"
     ],
     "times": ["Morning", "Midday", "Afternoon", "Evening"],
     "form": {
@@ -49,7 +49,7 @@
       "timeLabel": "Preferred time",
       "timePlaceholder": "Select a time",
       "messageLabel": "What would you like support with?",
-      "messagePlaceholder": "Optional — a few words about what's bringing you in.",
+      "messagePlaceholder": "Optional - a few words about what's bringing you in.",
       "consentLabel": "I consent to Nishit contacting me about my appointment request.",
       "submitLabel": "Send request",
       "submittingLabel": "Sending…",
@@ -62,20 +62,20 @@
   "hero": {
     "eyebrow": "Registered Massage Therapy",
     "headline": "Where clinical understanding meets the art of restorative touch.",
-    "subheading": "Kaya Care Massage and Wellness is the Shelburne practice of Nishit Shah, RMT — bringing 18+ years of experience across physiotherapy, rehabilitation, and therapeutic massage.",
+    "subheading": "Kaya Care Massage and Wellness is the Shelburne practice of Nishit Shah, RMT - bringing 18+ years of experience across physiotherapy, rehabilitation, and therapeutic massage.",
     "primaryCta": "Book a Session",
     "secondaryCta": "Explore his approach",
     "secondaryHref": "#approach",
     "trustLine": ["18+ years", "Physiotherapy background", "Shelburne, Ontario"],
     "image": {
       "src": "/images/Hero.png",
-      "alt": "Warm, low-lit therapeutic massage at Kaya Care Massage and Wellness — a therapist's hands working a heated compress along a client's back, soft steam rising.",
-      "placeholderLabel": "Hero — calm treatment room or hands at work, warm natural light"
+      "alt": "Warm, low-lit therapeutic massage at Kaya Care Massage and Wellness - a therapist's hands working a heated compress along a client's back, soft steam rising.",
+      "placeholderLabel": "Hero - calm treatment room or hands at work, warm natural light"
     }
   },
 
   "positioning": {
-    "text": "Care that begins with understanding the body — not just treating it."
+    "text": "Care that begins with understanding the body - not just treating it."
   },
 
   "credibility": {
@@ -92,20 +92,20 @@
     "eyebrow": "The Approach",
     "heading": "A thoughtful approach to recovery, relaxation, and long-term well-being.",
     "body": [
-      "Nishit's work is grounded in a background in physiotherapy — over a decade spent understanding how the body moves, compensates, holds tension, and recovers. That foundation shapes how he works today as a Registered Massage Therapist.",
-      "Every session begins with listening. Rather than working from a fixed routine, he reads posture, movement, and the areas carrying strain, then tailors hands-on therapeutic massage to what your body actually needs — whether that is relief from pain, support for mobility, or simply a return to calm."
+      "Nishit's work is grounded in a background in physiotherapy - over a decade spent understanding how the body moves, compensates, holds tension, and recovers. That foundation shapes how he works today as a Registered Massage Therapist.",
+      "Every session begins with listening. Rather than working from a fixed routine, he reads posture, movement, and the areas carrying strain, then tailors hands-on therapeutic massage to what your body actually needs - whether that is relief from pain, support for mobility, or simply a return to calm."
     ],
     "image": {
       "src": "/images/Approach.png",
-      "alt": "A calm, warmly lit treatment room at Kaya Care Massage and Wellness in Shelburne, Ontario — a neatly dressed massage table, soft ambient lighting, a round mirror, and a potted plant.",
-      "placeholderLabel": "Hands at work — close, textural, directional light"
+      "alt": "A calm, warmly lit treatment room at Kaya Care Massage and Wellness in Shelburne, Ontario - a neatly dressed massage table, soft ambient lighting, a round mirror, and a potted plant.",
+      "placeholderLabel": "Hands at work - close, textural, directional light"
     }
   },
 
   "treatments": {
     "eyebrow": "Treatment Pathways",
     "heading": "Care organized around your body, not a menu.",
-    "intro": "Each session is shaped around what you need rather than a fixed technique. These pathways are a starting point — Nishit will adapt the work as your body responds.",
+    "intro": "Each session is shaped around what you need rather than a fixed technique. These pathways are a starting point - Nishit will adapt the work as your body responds.",
     "items": [
       {
         "title": "Pain & Tension Relief",
@@ -140,29 +140,29 @@
 
   "about": {
     "eyebrow": "The Practitioner",
-    "heading": "Eighteen years of learning how bodies move — and how to help them rest.",
+    "heading": "Eighteen years of learning how bodies move - and how to help them rest.",
     "intro": "Nishit's path to massage therapy spans two countries and two disciplines. It is less a résumé than a long apprenticeship to the body.",
     "portrait": {
       "src": "/images/nishit-portrait.jpg",
       "alt": "Portrait of Nishit Shah, RMT, founder of Kaya Care Massage and Wellness.",
-      "placeholderLabel": "Portrait of Nishit — warm light, calm, off-centre"
+      "placeholderLabel": "Portrait of Nishit - warm light, calm, off-centre"
     },
     "pullQuote": "I spent over a decade learning how bodies move before I learned how to make them rest.",
     "acts": [
       {
         "heading": "The Foundation",
-        "body": "Nishit began in India, completing his education in physiotherapy and practising for over 12 years — developing a deep understanding of pain, posture, mobility, recovery, and patient-centred care.",
-        "caption": "India · Physiotherapy"
+        "body": "Nishit began in India, completing his education in physiotherapy and practising for over 12 years - developing a deep understanding of pain, posture, mobility, recovery, and patient-centred care.",
+        "caption": ["India", "Physiotherapy"]
       },
       {
         "heading": "The Crossing",
-        "body": "After moving to Canada, he pursued his Registered Massage Therapist education at the National Institute, while gaining Canadian clinical experience as a physiotherapy assistant — refining his hands-on skill within the Canadian healthcare environment.",
-        "caption": "Canada · RMT education"
+        "body": "After moving to Canada, he pursued his Registered Massage Therapist education at the National Institute, while gaining Canadian clinical experience as a physiotherapy assistant - refining his hands-on skill within the Canadian healthcare environment.",
+        "caption": ["Canada", "RMT education"]
       },
       {
         "heading": "The Practice Today",
-        "body": "Today Nishit works across wellness and clinical settings — supporting clients with pain, mobility, recovery, muscle tension, and relaxation. His care brings the understanding of his physiotherapy background together with the art of therapeutic massage. Today, that experience lives in his own practice — Kaya Care Massage and Wellness in Shelburne, Ontario.",
-        "caption": "Spa · Resort · Clinical"
+        "body": "Today Nishit works across wellness and clinical settings - supporting clients with pain, mobility, recovery, muscle tension, and relaxation. His care brings the understanding of his physiotherapy background together with the art of therapeutic massage. Today, that experience lives in his own practice - Kaya Care Massage and Wellness in Shelburne, Ontario.",
+        "caption": ["Spa", "Resort", "Clinical"]
       }
     ]
   },
@@ -188,11 +188,11 @@
     "championship": {
       "eyebrow": "The Craft",
       "heading": "Still learning, after eighteen years.",
-      "body": "Nishit is participating in the World Championship Massage — not to compete, but to learn from leading professionals, connect with therapists from around the world, and keep growing in a field that has been both his profession and his passion. For him, it is a chance to honour the art, science, and healing power of therapeutic touch.",
+      "body": "Nishit is participating in the World Championship Massage - not to compete, but to learn from leading professionals, connect with therapists from around the world, and keep growing in a field that has been both his profession and his passion. For him, it is a chance to honour the art, science, and healing power of therapeutic touch.",
       "image": {
         "src": "/images/Craft.jpg",
-        "alt": "Quiet natural texture — warm sunlight reflecting on the gently rippled surface of water.",
-        "placeholderLabel": "Atmospheric texture — stone, water, or steam"
+        "alt": "Quiet natural texture - warm sunlight reflecting on the gently rippled surface of water.",
+        "placeholderLabel": "Atmospheric texture - stone, water, or steam"
       }
     }
   },
@@ -200,7 +200,7 @@
   "method": {
     "eyebrow": "The Method",
     "heading": "Care that feels intentional, from the first minute.",
-    "intro": "A simple, consistent process is what makes the work predictable — and what lets you relax into it.",
+    "intro": "A simple, consistent process is what makes the work predictable - and what lets you relax into it.",
     "steps": [
       {
         "index": "01",
@@ -244,16 +244,16 @@
   "bookingCta": {
     "eyebrow": "Begin",
     "heading": "Begin with care that understands your body.",
-    "body": "Book a personalized session with Nishit, or reach out with a question first — either way, you'll be met with experienced, attentive care.",
+    "body": "Book a personalized session with Nishit, or reach out with a question first - either way, you'll be met with experienced, attentive care.",
     "primaryCta": "Book a Session",
     "secondaryCta": "Ask a question",
     "secondaryHref": "#contact"
   },
 
   "footer": {
-    "blurb": "Registered Massage Therapy informed by a background in physiotherapy — therapeutic care for pain, mobility, recovery, and calm.",
+    "blurb": "Registered Massage Therapy informed by a background in physiotherapy - therapeutic care for pain, mobility, recovery, and calm.",
     "contactTitle": "Contact",
-    "email": "[GET FROM NISHIT — business email]",
+    "email": "[GET FROM NISHIT - business email]",
     "phone": "(647) 282-6609",
     "location": "356 Col Phillips Dr, Shelburne, ON L9V 3V5",
     "socialTitle": "Follow",
@@ -262,7 +262,7 @@
       { "label": "LinkedIn", "href": "#" }
     ],
     "exploreTitle": "Explore",
-    "registration": "Registered Massage Therapist · CMTO Reg. # [GET FROM NISHIT]",
+    "registration": ["Registered Massage Therapist", "CMTO Reg. # [GET FROM NISHIT]"],
     "disclaimer": "Nishit Shah is a Registered Massage Therapist (CMTO) practising as Kaya Care Massage and Wellness in Shelburne, Ontario. His background in physiotherapy reflects education and experience in India; he provides massage therapy services in Canada.",
     "policies": [
       { "label": "Privacy Policy", "href": "#" },

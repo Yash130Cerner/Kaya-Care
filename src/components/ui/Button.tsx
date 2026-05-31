@@ -7,10 +7,10 @@ const base =
   'inline-flex items-center justify-center gap-2 font-sans font-medium uppercase tracking-[0.04em] rounded-btn transition-all duration-300 ease-calm focus-visible:outline-2 focus-visible:outline-offset-[3px] disabled:opacity-60 disabled:pointer-events-none';
 
 const variants: Record<Variant, string> = {
-  // Forest on ivory — high contrast, AA/AAA safe.
+  // Forest on ivory - high contrast, AA/AAA safe.
   primary:
     'bg-forest text-ivory-mist hover:bg-forest-deep shadow-soft hover:shadow-soft-lg [&_.arrow]:hover:translate-x-1',
-  // Hairline outline — quiet secondary action.
+  // Hairline outline - quiet secondary action.
   secondary:
     'border border-forest/35 text-forest hover:border-forest hover:bg-forest/[0.04] [&_.arrow]:hover:translate-x-1',
   // Text link with a drawing underline.

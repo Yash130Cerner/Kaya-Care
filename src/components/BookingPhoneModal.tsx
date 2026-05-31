@@ -5,7 +5,7 @@ import { useFocusTrap } from '@/hooks/useFocusTrap';
 import { Button } from '@/components/ui/Button';
 
 /**
- * Call-to-book modal — shown when `booking.mode === "phone"`.
+ * Call-to-book modal - shown when `booking.mode === "phone"`.
  *
  * A temporary flow while there is no online booking platform: clicking any
  * "Book a Session" button opens this instead of the appointment-request form
@@ -13,7 +13,7 @@ import { Button } from '@/components/ui/Button';
  *
  * Device behaviour of the tel: links:
  *   - phones  → open the dialer with the number pre-filled
- *   - tablet / desktop → may open FaceTime / Skype / Phone Link, or nothing —
+ *   - tablet / desktop → may open FaceTime / Skype / Phone Link, or nothing -
  *     so the number is always shown and a "Copy number" button is offered as a
  *     reliable fallback.
  */
@@ -43,7 +43,7 @@ export function BookingPhoneModal() {
       setCopied(true);
       setTimeout(() => setCopied(false), 2000);
     } catch {
-      // Clipboard unavailable (e.g. non-secure context) — the number is visible to copy by hand.
+      // Clipboard unavailable (e.g. non-secure context) - the number is visible to copy by hand.
     }
   };
 
@@ -86,7 +86,7 @@ export function BookingPhoneModal() {
           {phonePrompt.intro}
         </p>
 
-        {/* The number — tap to call on a phone, readable & copyable everywhere */}
+        {/* The number - tap to call on a phone, readable & copyable everywhere */}
         <a
           href={telHref}
           className="mt-7 inline-block font-display text-3xl tracking-tight text-forest transition-colors hover:text-clay sm:text-4xl"

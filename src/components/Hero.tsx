@@ -11,7 +11,7 @@ export function Hero() {
 
   return (
     <div id="top" className="relative overflow-hidden pt-28 sm:pt-32 lg:pt-40">
-      {/* Soft warm light, top-left — depth without darkness */}
+      {/* Soft warm light, top-left - depth without darkness */}
       <div
         aria-hidden="true"
         className="pointer-events-none absolute -left-40 -top-40 h-[34rem] w-[34rem] rounded-full opacity-60 blur-3xl"
@@ -74,7 +74,7 @@ export function Hero() {
               priority
               className="aspect-[4/5] w-full shadow-soft-lg sm:aspect-[3/4] lg:aspect-[4/5]"
             />
-            {/* Decorative hairline frame, offset — an editorial luxury detail */}
+            {/* Decorative hairline frame, offset - an editorial luxury detail */}
             <div
               aria-hidden="true"
               className="pointer-events-none absolute -bottom-4 -right-4 -z-10 hidden h-full w-full rounded-card border border-hairline lg:block"
